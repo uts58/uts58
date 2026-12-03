@@ -35,5 +35,8 @@ Includes Langfuse tracing, versioned prompts, RAGAS evals (0.97 faithfulness, 0.
 <a href="https://linkedin.com/in/uts58" target="_blank">
 <img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
 </a>
+<a href="mailto:usaha@glichin.com" target="_blank">
+<img src=https://img.shields.io/badge/email-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white alt=email style="margin-bottom: 5px;" />
+</a>
 </div>  
 <br/>  
